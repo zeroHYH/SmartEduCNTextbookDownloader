@@ -1,12 +1,13 @@
 // ==UserScript==
 // @name         国家中小学智慧教育平台 - 获取教材PDF直链
-// @namespace    https://github.com/zeroHYH/
-// @version      0.1
+// @version      0.1.1
 // @description  在教材详情页添加一个按钮，提取当前教材的PDF直链并带上Token跳转。
 // @author       zeroHYH
 // @match        https://basic.smartedu.cn/tchMaterial/detail*
 // @icon         https://basic.smartedu.cn/favicon.ico
 // @grant        none
+// @downloadURL  https://raw.githubusercontent.com/zeroHYH/SmartEduCNTextbookDownloader/main/SmartEduCNTextbookDownloader.user.js
+// @updateURL    https://raw.githubusercontent.com/zeroHYH/SmartEduCNTextbookDownloader/main/SmartEduCNTextbookDownloader.user.js
 // ==/UserScript==
 
 (function () {
